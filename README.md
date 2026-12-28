@@ -23,7 +23,7 @@ the post to `pending`), the paths for the previous slug are also invalidated.
 
 ## Installation
 
-- Requires PHP 8.2 or later
+- Requires PHP 8.3 or later
 - Requires WordPress 6.7 or later
 - Requires Composer
 
